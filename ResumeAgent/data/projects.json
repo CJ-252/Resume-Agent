@@ -1,0 +1,271 @@
+[
+  {
+    "name": "NC EMPT Framework",
+    "title_line": "SENG-4500 Capstone Project | React, Vite, Node.js, Docker, GitLab, Python",
+    "status": "ongoing",
+    "course": "SENG-4500",
+    "category": "Full Stack Development",
+    "description": "Worked as a member of a capstone development team to implement new features and resolve defects within the NC EMPT Framework application. Collaborated with the client to gather requirements and contributed to integrating requested enhancements into the existing codebase using React, Node.js, Python, Docker, and GitLab.",
+    "technologies": [
+      "React",
+      "Vite",
+      "Node.js",
+      "Docker",
+      "GitLab",
+      "Python"
+    ],
+    "skills": [
+      "Full Stack Development",
+      "Feature Development",
+      "Bug Fixing",
+      "Client Collaboration",
+      "Software Integration",
+      "Agile Development"
+    ],
+    "keywords": [
+      "React",
+      "Node.js",
+      "Docker",
+      "Git",
+      "GitLab",
+      "JavaScript",
+      "Frontend",
+      "Backend",
+      "Full Stack",
+      "Agile",
+      "Client Collaboration",
+      "Software Engineering",
+      "Web Application",
+      "Feature Development",
+      "Debugging"
+    ]
+  },
+  {
+    "name": "Testing and Defect Reporting Project",
+    "title_line": "SENG-3020 Software Verification and Validation | Java, Maven, JaCoCo, VS Code",
+    "status": "completed",
+    "course": "SENG-3020",
+    "category": "Software Testing",
+    "description": "Participated in a team-based software testing project focused on defect detection, test design, and coverage analysis. Developed test cases, EP tables, TCI tables, testing documentation, and automated test suites while evaluating faulty implementations and improving fault detection through systematic testing techniques.",
+    "technologies": [
+      "Java",
+      "Maven",
+      "JaCoCo",
+      "VS Code"
+    ],
+    "skills": [
+      "Unit Testing",
+      "Test Design",
+      "Equivalence Partitioning",
+      "Boundary Value Analysis",
+      "Statement Coverage",
+      "Branch Coverage",
+      "Defect Detection",
+      "Software Verification",
+      "Software Validation"
+    ],
+    "keywords": [
+      "Java",
+      "Maven",
+      "JaCoCo",
+      "JUnit",
+      "Testing",
+      "Quality Assurance",
+      "Software Verification",
+      "Software Validation",
+      "Coverage Analysis",
+      "Boundary Value Analysis",
+      "Equivalence Partitioning",
+      "Defect Detection",
+      "Test Cases",
+      "Automation Testing"
+    ]
+  },
+  {
+    "name": "Product Catalog API",
+    "title_line": "Personal Learning Project | C#, ASP.NET Core, Entity Framework Core, SQLite",
+    "status": "completed",
+    "course": "Personal Learning Project",
+    "category": "Backend Development",
+    "description": "Developed a backend product catalog API to strengthen knowledge of RESTful service design and database-driven application development. Implemented CRUD operations and data persistence using ASP.NET Core, Entity Framework Core, and SQLite while gaining experience with API architecture and relational database management.",
+    "technologies": [
+      "C#",
+      "ASP.NET Core",
+      "Entity Framework Core",
+      "SQLite"
+    ],
+    "skills": [
+      "REST APIs",
+      "Backend Development",
+      "Database Design",
+      "ORM Usage",
+      "CRUD Operations",
+      "API Development"
+    ],
+    "keywords": [
+      "C#",
+      "ASP.NET Core",
+      "REST API",
+      "RESTful Services",
+      "Entity Framework Core",
+      "EF Core",
+      "SQLite",
+      "SQL",
+      "Backend Development",
+      "Web API",
+      "CRUD",
+      "Database",
+      "JSON",
+      "Server Development"
+    ]
+  },
+  {
+    "name": "Portfolio Website",
+    "title_line": "Personal Project | HTML, CSS, JavaScript, GitHub Pages",
+    "status": "completed",
+    "course": "Personal Project",
+    "category": "Web Development",
+    "description": "Designed and developed a personal portfolio website to showcase technical projects, coursework, and software development skills. Implemented responsive layouts and interactive user interface elements, including a custom spider animation, before deploying the site through GitHub Pages.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GitHub Pages"
+    ],
+    "skills": [
+      "Frontend Development",
+      "Responsive Design",
+      "Web Deployment",
+      "UI Development"
+    ],
+    "keywords": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Frontend",
+      "Responsive Design",
+      "GitHub Pages",
+      "UI",
+      "UX",
+      "Web Development",
+      "Animation",
+      "Portfolio",
+      "Deployment",
+      "Static Site"
+    ]
+  },
+  {
+    "name": "C# Chatbot",
+    "title_line": "Personal Project | C#, Foundry Local, Ollama",
+    "status": "ongoing",
+    "course": "Personal Project",
+    "category": "AI Development",
+    "description": "Developed a chatbot application to explore conversational AI concepts and local large language model integration. Utilized C# and Foundry Local while investigating locally hosted AI workflows and prompt-driven interactions.",
+    "technologies": [
+      "C#",
+      "Foundry Local",
+      "Ollama"
+    ],
+    "skills": [
+      "Chatbot Development",
+      "LLM Integration",
+      "AI Applications",
+      "Prompt Engineering"
+    ],
+    "keywords": [
+      "C#",
+      "Chatbot",
+      "LLM",
+      "Artificial Intelligence",
+      "Prompt Engineering",
+      "Foundry Local",
+      "Ollama",
+      "Natural Language Processing",
+      "Conversational AI",
+      "Generative AI",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Grammar-Constrained Decoding",
+    "title_line": "Programming Languages Project | Python, LLMs, JSON Schema",
+    "status": "completed",
+    "course": "Programming Languages",
+    "category": "Artificial Intelligence",
+    "description": "Investigated grammar-constrained decoding techniques for generating structured person data from large language models. Evaluated the relationship between syntactic validity and semantic correctness by comparing schema-compliant outputs against expected data accuracy.",
+    "technologies": [
+      "Python",
+      "LLMs",
+      "JSON Schema"
+    ],
+    "skills": [
+      "Artificial Intelligence",
+      "Prompt Engineering",
+      "Grammar-Constrained Decoding",
+      "Data Validation",
+      "Model Evaluation"
+    ],
+    "keywords": [
+      "Python",
+      "LLM",
+      "Artificial Intelligence",
+      "JSON",
+      "JSON Schema",
+      "Grammar-Constrained Decoding",
+      "Structured Output",
+      "Model Evaluation",
+      "Prompt Engineering",
+      "Data Validation",
+      "Programming Languages",
+      "NLP"
+    ]
+  },
+  {
+    "name": "Resume Tailoring Agent",
+    "title_line": "Personal Project | Python, React, TypeScript, FastAPI, ChromaDB, Ollama, Qwen",
+    "status": "in progress",
+    "course": "Personal Project",
+    "category": "AI Applications",
+    "description": "Building a local AI-powered application that analyzes job postings, identifies relevant experience, and generates tailored resumes aligned with employer requirements. Integrates semantic search, vector embeddings, retrieval-augmented generation, and locally hosted language models to improve resume customization and ATS keyword alignment.",
+    "technologies": [
+      "Python",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "ChromaDB",
+      "Ollama",
+      "Qwen 2.5 7B",
+      "nomic-embed-text"
+    ],
+    "skills": [
+      "Retrieval-Augmented Generation",
+      "Semantic Search",
+      "Vector Databases",
+      "Embeddings",
+      "Prompt Engineering",
+      "API Development",
+      "Full Stack Development",
+      "Artificial Intelligence"
+    ],
+    "keywords": [
+      "Python",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "ChromaDB",
+      "Vector Database",
+      "Embeddings",
+      "Semantic Search",
+      "RAG",
+      "Retrieval-Augmented Generation",
+      "Ollama",
+      "Qwen",
+      "LLM",
+      "Artificial Intelligence",
+      "Resume Analysis",
+      "ATS",
+      "Prompt Engineering",
+      "Full Stack Development"
+    ]
+  }
+]

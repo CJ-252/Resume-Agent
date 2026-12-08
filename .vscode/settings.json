@@ -1,0 +1,3 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/ResumeAgent/venv/Scripts/python.exe"
+}
